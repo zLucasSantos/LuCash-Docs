@@ -43,38 +43,62 @@
 <body>
     <div class="container">
         <h1>Política de Privacidade</h1>
-        <p><strong>Última atualização:</strong> 11 de março de 2026</p>
+        <p><strong>Última atualização:</strong> 1 de janeiro de 2027</p>
 
-        <p>A sua privacidade é uma prioridade para o <strong>LuCash</strong>. Esta política descreve como tratamos as suas informações no nosso aplicativo de controle financeiro.</p>
+        <p>O <strong>LuCash</strong> é um aplicativo de controle financeiro para Android. Você não precisa criar conta para usar, e nós não temos servidores que recebam os seus dados. Esta página explica o que fica no seu celular e o que só sai dele quando você escolhe.</p>
 
-        <h2>1. Coleta de Dados</h2>
-        <p>O <strong>LuCash</strong> é um aplicativo projetado para funcionar de forma prioritariamente <strong>offline</strong>. Não coletamos, armazenamos em servidores externos ou compartilhamos seus dados financeiros pessoais.</p>
+        <h2>1. O que fica no seu celular</h2>
         <ul>
-            <li><strong>Dados Financeiros:</strong> Todas as informações sobre gastos, contas, orçamentos e patrimônio inseridas por você são armazenadas exclusivamente no banco de dados local (Isar) do seu dispositivo.</li>
-            <li><strong>Autenticação Biométrica:</strong> Utilizamos a biometria do sistema (FaceID/Impressão Digital) apenas para validar o acesso ao app. O LuCash não tem acesso aos seus dados biométricos reais, apenas ao resultado da autenticação fornecido pelo sistema operacional.</li>
+            <li><strong>Dados financeiros:</strong> os gastos, contas, cartões, metas e valores que você anota ficam guardados no seu aparelho. Nós não temos acesso a eles.</li>
+            <li><strong>Senha e biometria:</strong> a digital ou o rosto são conferidos pelo Android. O LuCash só recebe a resposta, se deu certo ou não, e nunca os seus dados biométricos.</li>
+            <li><strong>Extratos importados:</strong> os arquivos CSV ou OFX que você escolher importar são lidos somente no seu dispositivo.</li>
         </ul>
 
-        <h2>2. Uso de Permissões</h2>
-        <p>O aplicativo pode solicitar as seguintes permissões para funcionar corretamente:</p>
+        <h2>2. Avisos do banco (opcional)</h2>
+        <p>O LuCash pode ler as notificações dos aplicativos de banco para sugerir um gasto já preenchido. Isso vem desligado e só funciona se você autorizar o acesso às notificações nas configurações do Android.</p>
         <ul>
-            <li><strong>Armazenamento:</strong> Para permitir que você exporte backups ou importe dados financeiros.</li>
-            <li><strong>Notificações:</strong> Para lembretes de contas a pagar e alertas de orçamento definidos por você.</li>
+            <li><strong>O que é lido:</strong> o Android dá ao app acesso às notificações do aparelho. O LuCash considera apenas as de uma lista de aplicativos de banco e de pagamento, e só as que têm um valor em reais. As demais são ignoradas e não são guardadas.</li>
+            <li><strong>Códigos de acesso:</strong> avisos que parecem conter senha, token ou código de confirmação são descartados.</li>
+            <li><strong>O que é guardado:</strong> o texto do aviso fica no celular até o app interpretá-lo. Depois, resta um resumo com tipo, valor e estabelecimento, por no máximo 30 dias. O que você lançar passa a fazer parte das suas anotações.</li>
+            <li><strong>Para onde vai:</strong> esse conteúdo não é enviado a nós nem a terceiros. O LuCash não acessa a sua conta no banco nem pede a senha dela.</li>
+            <li><strong>Como desligar:</strong> retire a autorização nas configurações do Android, em acesso a notificações. Os avisos guardados são apagados quando o app percebe a mudança.</li>
         </ul>
 
-        <h2>3. Segurança</h2>
-        <p>Implementamos medidas de segurança robustas para proteger seus dados localmente, incluindo o uso de armazenamento seguro para chaves sensíveis e integração com as proteções nativas do seu sistema operacional.</p>
+        <h2>3. O que sai do celular, só se você quiser</h2>
+        <ul>
+            <li><strong>Backup no Google Drive:</strong> se você conectar sua conta Google, o LuCash envia uma cópia dos seus dados para uma pasta reservada ao aplicativo no <em>seu</em> Google Drive. O app usa o e-mail da conta para mostrar qual está conectada e não lê nenhum outro arquivo do seu Drive. A cópia automática, se ligada, é feita no máximo uma vez por dia. Ficam guardadas as 5 mais recentes. A cópia não passa por servidores nossos.</li>
+            <li><strong>Analisar com IA:</strong> o app monta um texto com a sua pergunta, totais e lançamentos do período, e mostra tudo antes do envio. Nomes e descrições só entram se você ligar essa opção. Você escolhe para qual aplicativo mandar, e a partir daí vale a política de privacidade desse aplicativo.</li>
+            <li><strong>Arquivos e imagens:</strong> backups em arquivo, planilhas, relatórios e imagens vão somente para onde você salvar ou compartilhar.</li>
+        </ul>
+        <p>O uso das informações recebidas das APIs do Google segue a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos Serviços de API do Google</a>, incluindo os requisitos de uso limitado.</p>
 
-        <h2>4. Backup e Sincronização</h2>
-        <p>Como o app é offline, a responsabilidade pela segurança dos dados físicos (o aparelho) e pela realização de backups (através da função de exportação do app) é do usuário.</p>
+        <h2>4. Permissões</h2>
+        <ul>
+            <li><strong>Notificações:</strong> para enviar os lembretes de contas e os alertas que você definir.</li>
+            <li><strong>Alarmes:</strong> para o lembrete chegar no horário certo.</li>
+            <li><strong>Acesso às notificações:</strong> para ler os avisos do banco, como explicado no item 2. É opcional.</li>
+            <li><strong>Biometria:</strong> para abrir o app com a digital ou o rosto.</li>
+            <li><strong>Internet:</strong> para o backup no Google Drive. As atualizações do app passam pela Google Play.</li>
+        </ul>
 
-        <h2>5. Alterações nesta Política</h2>
-        <p>Podemos atualizar nossa Política de Privacidade de tempos em tempos. Recomendamos que você revise esta página periodicamente para quaisquer alterações.</p>
+        <h2>5. Segurança</h2>
+        <p>O app abre com senha ou biometria. Os backups são protegidos com criptografia a partir da sua senha do LuCash. A exceção é quando a senha ainda não foi digitada depois de atualizar de uma versão antiga: nesse caso, a cópia vai sem essa proteção. O LuCash também desativa o backup automático do Android, para que seus dados não sejam copiados sem você saber.</p>
+        <p>Cuide do seu aparelho e guarde uma cópia dos seus dados. Sem um backup, não temos como recuperá-los.</p>
 
-        <h2>6. Contato</h2>
-        <p>Se você tiver alguma dúvida ou sugestão sobre nossa Política de Privacidade, não hesite em entrar em contato através do nosso repositório oficial no GitHub.</p>
+        <h2>6. Como apagar os seus dados</h2>
+        <ul>
+            <li><strong>No celular:</strong> em Configurações, use <em>Apagar todos os dados</em>. Uma cópia fica guardada no aparelho por 7 dias, caso você mude de ideia, e pode ser apagada antes. Desinstalar o app também remove o que está guardado nele.</li>
+            <li><strong>No Google Drive:</strong> apagar os dados do celular não apaga os backups. Para removê-los, abra as configurações do Google Drive, entre em <em>Gerenciar apps</em> e exclua os dados do LuCash. Você pode desconectar a conta Google a qualquer momento nas Configurações do app.</li>
+        </ul>
+
+        <h2>7. Alterações nesta política</h2>
+        <p>Se o app mudar a forma de tratar os dados, atualizaremos esta página e a data no topo.</p>
+
+        <h2>8. Contato</h2>
+        <p>Para dúvidas sobre privacidade, use <em>Mande uma ideia ou um problema</em>, dentro do app, ou o contato do desenvolvedor na <a href="https://play.google.com/store/apps/details?id=com.lucodestudio.lucash">página do LuCash na Play Store</a>.</p>
 
         <div class="footer">
-            <p>&copy; 2026 LuCash - Controle Financeiro Pessoal</p>
+            <p>&copy; 2027 LuCash - Controle Financeiro Pessoal</p>
         </div>
     </div>
 </body>
